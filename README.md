@@ -1,4 +1,4 @@
-#Student Management System
+#My Project
 
 ##Team Members
 1.Rutuja Kale
